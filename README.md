@@ -1,5 +1,6 @@
 # Flask DevOps API with AWS RDS (PostgreSQL)
 
+Production-ready Flask API containerized with Docker and designed for deployment on AWS
 Simple REST API built with Flask, connected to AWS RDS PostgreSQL.
 Includes authentication via API token, Docker support, and healthcheck endpoint.
 
